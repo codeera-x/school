@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Academics</title>
+  </head>
+  <body>
+    <header>
+      <a href="./index.html" class="logo">
+        <img src="./images/schoollogo1.png" alt="logo" />
+      </a>
+      <nav class="nav-bar">
+        <ul class="menu" role="list">
+          <li role="listitem">
+            <a href="./index.html">Home</a>
+          </li>
+          <li role="listitem">
+            <a href="./aboutus.html">About Us</a>
+          </li>
+          <li role="listitem">
+            <a class="active" href="./academics.html">Academics</a>
+          </li>
+          <li role="listitem">
+            <a href="./addmission.html">Addmission</a>
+          </li>
+          <li role="listitem">
+            <a href="./contactus.html">Contact Us</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="media-nav">
+        <div class="cta"><a href="./login.html">Login for CBT</a></div>
+        <div onclick="toggleMenu()" class="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero-acad">
+      <div class="hero-text">
+        <h1>Discover. Learn. Innovate.</h1>
+        <p>
+          At Codeera-X University, education goes beyond textbooks and
+          classrooms. We empower you to think critically and create fearlessly through dynamic academic programs designed for
+          the leaders of tomorrow.
+        </p>
+      </div>
+      <div class="hero-cta">
+        <div class="cta"><a href="#">Apply Now</a></div>
+      </div>
+    </section>
+
+    <section class="philosophy">
+      <div class="philo-img">
+        <img src="./images/philo2.jpg" alt="books" >
+      </div>
+      
+      <div class="philo-content">
+        <h2>Learning That Prepares You for the Future</h2>
+        <p>
+          Our approach to education blends theory, practical experience, and
+          innovation. Whether you're pursuing undergraduate, postgraduate, or
+          professional studies, our goal is simple:
+        </p>
+        <ul>
+          <li><span><i class="fa-solid fa-circle-check"></i></span> Equip you with in-demand skills</li>
+          <li><span><i class="fa-solid fa-circle-check"></i></span> Foster critical thinking and problem-solving</li>
+          <li><span><i class="fa-solid fa-circle-check"></i></span> Prepare you to lead in a global, tech-driven world</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="main-faculties">
+
+      <div class="main-fac-head">
+        <h2>Explore Our Faculties</h2>
+        <p>Codeera-X University offers a wide range of programs across diverse fields:</p>
+      </div>
+      <div class="main-fac-container">
+
+        <div id="science-tech" class="main-fac-div">
+          <h3>Faculty of Science & Technology</h3>
+          <p>Innovate, build, and shape the future with cutting-edge STEM programs.</p>
+          <div class="main-fac-cards">
+            <div class="main-fac-card">
+              <h4>B.Sc. Computer Science</h4>
+              <img src="./images/computersc.jpg" alt="Computer Science">
+            </div>
+            <div class="main-fac-card">
+              <h4>B.Sc. Data Science & AI</h4>
+              <img src="./images/data.jpg" alt="Data Science & AI">
+            </div>
+            <div class="main-fac-card">
+              <h4>B.Eng. Software Engineering</h4>
+              <img src="./images/software.jpg" alt="Software Engineering">
+            </div>
+            <div class="main-fac-card">
+              <h4>B.Sc. Cybersecurity</h4>
+              <img src="./images/cyber.jpg" alt="Cybersecurity">
+            </div>
+          </div>
+        </div>
+
+        <div id="business" class="main-fac-div">
+          <h3>Faculty of Business & Management</h3>
+          <p>Develop leadership skills and strategic thinking for the global economy.</p>
+          <div class="main-fac-cards">
+            <div class="main-fac-card">
+              <h4>B.Sc. Business Administration</h4>
+              <img src="./images/bisadmin.jpg" alt="Business Administration">
+            </div>
+            <div class="main-fac-card">
+              <h4>B.Sc. Marketing & Digital Strategy</h4>
+              <img src="./images/marketing.jpg" alt="Marketing & Digital Strategy">
+            </div>
+            <div class="main-fac-card">
+              <h4>B.Sc. Accounting & Finance</h4>
+              <img src="./images/accounting.jpg" alt="Accounting & Finance">
+            </div>
+            <div class="main-fac-card">
+              <h4>MBA & Executive Programs</h4>
+              <img src="./images/mba.jpg" alt="MBA & Executive Programs">
+            </div>
+          </div>
+        </div>
+
+        <div id="arts" class="main-fac-div">
+          <h3>Faculty of Arts & Social Sciences</h3>
+          <p>Understand society, culture, and human behavior through creative study.</p>
+          <div class="main-fac-cards">
+            <div class="main-fac-card">
+              <h4>B.A. Psychology</h4>
+              <img src="./images/psychology.jpg" alt="Psychology">
+            </div>
+            <div class="main-fac-card">
+              <h4>B.A. International Relations</h4>
+              <img src="./images/international.jpg" alt="International Relations">
+            </div>
+            <div class="main-fac-card">
+              <h4>B.A. Media & Communication</h4>
+              <img src="./images/media.jpg" alt="Media & Communication">
+            </div>
+            <div class="main-fac-card">
+              <h4>B.A. Linguistics & Literature</h4>
+              <img src="./images/linguistics.jpg" alt="Linguistics & Literature">
+            </div>
+          </div>
+        </div>
+
+        <div id="post-graduate" class="main-fac-div">
+          <h3>Postgraduate Studies</h3>
+          <p>Pushing the boundaries of knowledge through advanced research.</p>
+          <div class="main-fac-cards">
+            <div class="main-fac-card">
+              <h4>M.Sc. & Ph.D. in Computing</h4>
+              <img src="./images/computing.jpg" alt="Computing">
+            </div>
+            <div class="main-fac-card">
+              <h4>M.Sc. Business Analytics</h4>
+              <img src="./images/mscbusiness2.jpg" alt="Business Analytics">
+            </div>
+            <div class="main-fac-card">
+              <h4>Masters in Arts & Humanities</h4>
+              <img src="./images/mastersarts.jpg" alt="Arts & Humanities">
+            </div>
+            <div class="main-fac-card">
+              <h4>Professional Certification Programs</h4>
+              <img src="./images/professional.jpg" alt="Professional Certification Programs">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="research">
+      <div class="research-content">
+        <h2>Where Ideas Turn Into Impact</h2>
+        <p>At Codeera-X, we champion innovation and discovery. Our research labs and innovation hubs enable students and faculty to:</p>
+        <ul>
+          <li><span><i class="fa-solid fa-circle-check"></i></span> Collaborate on real-world projects</li>
+          <li><span><i class="fa-solid fa-circle-check"></i></span> Develop cutting-edge solutions</li>
+          <li><span><i class="fa-solid fa-circle-check"></i></span> Partner with industry leaders</li>
+          <li><span><i class="fa-solid fa-circle-check"></i></span> Showcase work in global conferences and journals</li>
+        </ul>
+      </div>
+      <div class="research-img">
+        <img src="./images/research.jpg" alt="research & innovation">
+      </div>
+    </section>
+
+    <section class="learning">
+      <h2>Designed to Help You Succeed</h2>
+      
+      <div class="learning-content">
+        <div class="learning-card">
+          <div class="card-content">
+            <h3>Smart Classrooms & Digital Labs</h3>
+            <p>Learn using the latest technologies.</p>
+          </div>
+          <div class="card-img">
+            <img src="./images/smart.jpg" alt="smart classrooms">
+          </div>
+        </div>
+
+        <div class="learning-card">
+          <div class="card-content">
+            <h3>Virtual Learning Environment</h3>
+            <p>Access lectures, materials, and assignments online.</p>
+          </div>
+          <div class="card-img">
+            <img src="./images/virtual.jpg" alt="virtual learning">
+          </div>
+        </div>
+
+        <div class="learning-card">
+          <div class="card-content">
+            <h3>Student Support Centers</h3>
+            <p>Academic advisors and mentorship programs.</p>
+          </div>
+          <div class="card-img">
+            <img src="./images/student.jpg" alt="student support">
+          </div>
+        </div>
+
+        <div class="learning-card">
+          <div class="card-content">
+            <h3>Global Exchange Programs</h3>
+            <p>Study abroad opportunities with partner universities.</p>
+          </div>
+          <div class="card-img">
+            <img src="./images/global.jpg" alt="global exchange">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="about">
+          <div class="footer-logo">
+            <img src="./images/schoollogo1.png" alt="" />
+            <h4>Codeera-X University</h4>
+          </div>
+          <p>
+            Is committed to excellence in education, research, and innovation.
+          </p>
+          <p>We empower our students to become leaders, thinkers,</p>
+          <p>and problem-solvers who make a meaningful impact on the world.</p>
+          <div class="media-links">
+            <span
+              ><a href="#"><i class="fa-brands fa-facebook-f"></i></a></span
+            ><span
+              ><a href="#"><i class="fa-brands fa-x-twitter"></i></a></span
+            ><span
+              ><a href="#"><i class="fa-brands fa-instagram"></i></a></span
+            ><span
+              ><a href="#"><i class="fa-brands fa-linkedin-in"></i></a
+            ></span>
+          </div>
+        </div>
+
+        <div class="links">
+          <h4>Quick links</h4>
+          <ul class="link-list" role="list">
+            <li role="listitem"><a href="./aboutus.html">About Us</a></li>
+            <li role="listitem"><a href="./academics.html">Academics</a></li>
+            <li role="listitem"><a href="./addmission.html">Addmissions</a></li>
+            <li role="listitem"><a href="./resources.html">Resources</a></li>
+            <li role="listitem"><a href="./contactus.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="program-list">
+          <h4>Programs</h4>
+          <ul class="programs" role="list">
+            <li role="listitem">Science</li>
+            <li role="listitem">Commerce</li>
+            <li role="listitem">Robotics</li>
+            <li role="listitem">Engineering</li>
+            <li role="listitem">Fashion dev</li>
+            <li role="listitem">Game Design</li>
+          </ul>
+        </div>
+
+        <div class="get-in-touch">
+          <h4>Get in Touch</h4>
+
+          <ul class="contact" role="list">
+            <li role="listitem">
+              <div class="get-span">
+                <i class="fa-solid fa-phone"></i>
+                <span> +234 XXX XXX XXXX</span>
+              </div>
+              <p>Phone Number</p>
+            </li>
+
+            <li role="listitem">
+              <div class="get-span">
+                <i class="fa-solid fa-envelope"></i>
+                <span>info@Codeera-X.COM</span>
+              </div>
+              <p>Email Address</p>
+            </li>
+
+            <li role="listitem">
+              <div class="get-span">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Eleyele Road, Ibadan, Oyo State</span>
+              </div>
+              <p>Address</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        <h6>Copyright 2025 Powered by Codeera-X</h6>
+      </div>
+    </footer>
+  </body>
+  <script src="./js/script.js"></script>
+</html>

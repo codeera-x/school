@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet" />
+      <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>About us</title>
+  </head>
+  <body>
+    <header>
+      <a href="./index.html" class="logo">
+        <img src="./images/schoollogo1.png" alt="logo" />
+      </a>
+      <nav class="nav-bar">
+        <ul class="menu" role="list">
+          <li role="listitem">
+            <a href="./index.html">Home</a>
+          </li>
+          <li role="listitem">
+            <a class="active" href="./aboutus.html">About Us</a>
+          </li>
+          <li role="listitem">
+            <a href="./academics.html">Academics</a>
+          </li>
+          <li role="listitem">
+            <a href="./addmission.html">Addmission</a>
+          </li>
+          <li role="listitem">
+            <a href="./contactus.html">Contact Us</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="media-nav">
+        <div class="cta"><a href="./login.html">Login for CBT</a></div>
+        <div onclick="toggleMenu()" class="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero-aboutus">
+      <div class="hero-text">
+        <h1>Shaping Tomorrow's Innovators, Today</h1>
+        <p>
+          At Codeera-X University, we merge technology, creativity, and
+          innovation to empower the next generation of leaders, creators, and
+          problem-solvers.
+        </p>
+      </div>
+      <div class="hero-cta">
+        <div class="cta"><a href="#">Explore Our Programs</a></div>
+      </div>
+    </section>
+
+    <section class="our-story">
+      <div class="aboutus story">
+        <div class="about-text">
+          <h2>Where Passion Meets Innovation</h2>
+          <p>
+            Founded with a vision to revolutionize education
+            <span>Codeera-X University </span>has become a hub for
+            <span
+              >cutting-edge research, innovation, and practical learning.</span
+            >
+            <br />
+            <br />
+            We believe that education should be
+            <span>experiential, dynamic, and impactful </span>
+            — equipping students with the skills and mindset needed to thrive in
+            an ever-changing world.
+            <br />
+            <br />
+            Our programs combine
+            <span>theory, real-world projects, and hands-on learning </span>to
+            prepare graduates who are ready to lead in tech, business, arts, and
+            beyond.
+          </p>
+        </div>
+        <div class="about-img">
+          <img src="./images/ourstory.jpg" alt="lecturer teaching" />
+        </div>
+      </div>
+    </section>
+
+    <section class="mission-vision"  data-aos="fade-up">
+      <div class="mv-header">
+        <h2>Our Mission and Vision</h2>
+      </div>
+      <div class="mv-container">
+        <div class="mission">
+          <span><i class="fa-solid fa-bullseye"></i></span>
+          <h3>Our Mission</h3>
+          <p>
+            To empower learners with innovative education, foster global
+            collaboration, and inspire solutions that transform society.
+          </p>
+        </div>
+        <div class="vision">
+          <span><i class="fa-solid fa-eye"></i></span>
+          <h3>Our Vision</h3>
+          <p>
+            To become a world-leading digital-first university producing
+            innovators, creators, and leaders who shape industries and drive
+            positive change.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-choose">
+      <div class="choose-head">
+        <h2>Why Choose Codeera-X University?</h2>
+        <p>The Codeera-X Advantage</p>
+      </div>
+      <div class="choose-cards">
+        <div class="choose-card">
+          <div>
+            <span><i class="fa-solid fa-graduation-cap"></i></span>
+            <h3>World-Class Faculty</h3>
+            <p>
+              Learn from experienced professors and
+              researchers.
+            </p>
+          </div>
+          <button class="newsbtn choose">
+            <a href="#">Read More <i class="fa-solid fa-chevron-right"></i></a>
+          </button>
+        </div>
+
+        <div class="choose-card">
+          <div>
+            <span><i class="fa-solid fa-lightbulb"></i></span>
+            <h3>Innovative Learning</h3>
+            <p>
+              Access modern labs and cutting-edge tech.
+            </p>
+          </div>
+          <button class="newsbtn choose">
+            <a href="#">Read More<i class="fa-solid fa-chevron-right"></i></a>
+          </button>
+        </div>
+
+        <div class="choose-card">
+          <div>
+            <span><i class="fa-solid fa-earth-africa"></i></span>
+            <h3>Global Opportunities</h3>
+            <p>Partnerships with top institutions and companies worldwide.</p>
+          </div>
+          <button class="newsbtn choose">
+            <a href="#">Read More <i class="fa-solid fa-chevron-right"></i></a>
+          </button>
+        </div>
+
+        <div class="choose-card">
+          <div>
+            <span><i class="fa-solid fa-rocket"></i></span>
+            <h3>Career-Ready Programs</h3>
+            <p>Gain practical skills employers are looking for.</p>
+          </div>
+          <button class="newsbtn choose">
+            <a href="#">Read More <i class="fa-solid fa-chevron-right"></i></a>
+          </button>
+        </div>
+      </div>
+    </section>
+
+      <section class="final-cta">
+      <div class="final-text">
+        <h2>Ready to Start Your Journey?</h2>
+        <p>Be part of a community of thinkers, creators, and innovators. Let's build the future — together.</p>
+      </div>
+      <div class="cta-div">
+        <div class="cta"><a href="#">Apply Now</a></div>
+        <div class="cta"><a href="#">Contact Us</a></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="about">
+          <div class="footer-logo">
+            <img src="./images/schoollogo1.png" alt="" />
+            <h4>Codeera-X University</h4>
+          </div>
+          <p>
+            Is committed to excellence in education, research, and innovation.
+          </p>
+          <p>We empower our students to become leaders, thinkers,</p>
+          <p>and problem-solvers who make a meaningful impact on the world.</p>
+          <div class="media-links">
+            <span
+              ><a href="#"><i class="fa-brands fa-facebook-f"></i></a></span
+            ><span
+              ><a href="#"><i class="fa-brands fa-x-twitter"></i></a></span
+            ><span
+              ><a href="#"><i class="fa-brands fa-instagram"></i></a></span
+            ><span
+              ><a href="#"><i class="fa-brands fa-linkedin-in"></i></a
+            ></span>
+          </div>
+        </div>
+
+        <div class="links">
+          <h4>Quick links</h4>
+          <ul class="link-list" role="list">
+            <li role="listitem"><a href="./aboutus.html">About Us</a></li>
+            <li role="listitem"><a href="./academics.html">Academics</a></li>
+            <li role="listitem"><a href="./addmission.html">Addmissions</a></li>
+            <li role="listitem"><a href="./resources.html">Resources</a></li>
+            <li role="listitem"><a href="./contactus.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="program-list">
+          <h4>Programs</h4>
+          <ul class="programs" role="list">
+            <li role="listitem">Science</li>
+            <li role="listitem">Commerce</li>
+            <li role="listitem">Robotics</li>
+            <li role="listitem">Engineering</li>
+            <li role="listitem">Fashion dev</li>
+            <li role="listitem">Game Design</li>
+          </ul>
+        </div>
+
+        <div class="get-in-touch">
+          <h4>Get in Touch</h4>
+
+          <ul class="contact" role="list">
+            <li role="listitem">
+              <div class="get-span">
+                <i class="fa-solid fa-phone"></i>
+                <span> +234 XXX XXX XXXX</span>
+              </div>
+              <p>Phone Number</p>
+            </li>
+
+            <li role="listitem">
+              <div class="get-span">
+                <i class="fa-solid fa-envelope"></i>
+                <span>info@Codeera-X.COM</span>
+              </div>
+              <p>Email Address</p>
+            </li>
+
+            <li role="listitem">
+              <div class="get-span">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Eleyele Road, Ibadan, Oyo State</span>
+              </div>
+              <p>Address</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        <h6>Copyright 2025 Powered by Codeera-X</h6>
+      </div>
+    </footer>
+  </body>
+  <script src="./js/script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+  AOS.init();
+</script>
+</html>
