@@ -6,22 +6,31 @@ let cssScore = 0;
 let jsScore = 0;
 let averageScore = 0;
 
+//       const arraysEqualUnordered = (arr1, arr2) => {
+//   if (arr1.length !== arr2.length) return false;
+//   return arr1.sort().every((val, index) => val === arr2.sort()[index]);
+// }
+
+const arraysEqual = (arr1, arr2) => {
+  if (arr1.length !== arr2.length) return false;
+  return arr1.every((val, index) => val === arr2[index]);
+}
 
 const answers =[
   {"question1": "Hyper Text Markup Language"},
-  {"question2": "&lt h1> Welcome &lt /h1 &gt"},
+  {"question2": "<h1> Welcome </h1>"},
   {"question3": "Tim Berners-Lee"},
-  {"question4": "&lt !DOCTYPE html >"},
-  {"question5": " &lt h1>"},
-  {"question6": ["div", "p", "section"]},
+  {"question4": "<!DOCTYPE html>"},
+  {"question5": "<h1>"},
+  {"question6": ['The world wide web consortium']},
   {"question7": "p"},
   {"question8": "A selector and a declaration block"},
   {"question9": "#"},
   {"question10": "Selects all HTML elements on the page"},
-  {"question11": "p.highlight"},
+  {"question11": ["p.highlight"]},
   {"question12": "/* This is a comment */"},
   {"question13": "Brendan Eich"},
-  {"question14": ["const name = &quot; John &quot;;", "var name = &quot; John &quot;;"]},
+  {"question14": ["const name = \" John \"", "var name = \" John \""]},
   {"question15": ["number"]},
   {"question16": "push()"},
   {"question17": "53"},
@@ -76,13 +85,13 @@ prevBtn.addEventListener("click", (event) => {
   }
 });
 
-// submit button
+// submit Cbt button
 submitBtn.addEventListener("click", (event) => {
   event.preventDefault();
 
-  htmlScore = 0;
-  cssScore = 0;
-  jsScore = 0;
+  // htmlScore = 0;
+  // cssScore = 0;
+  // jsScore = 0;
 
 
   // Loop through questions and check selected answers
@@ -119,48 +128,81 @@ submitBtn.addEventListener("click", (event) => {
   // });
 
   // final result display
+
+  totalScore = 0
   
   for (let index = 0; index < questionCount; index++) {
+
+// console.log(`This is the question index answers.question${index + 1}`)
+
     const question = questions[index];
     const answer = answers[index]
 
     let questionValue = ""
     const inputType = question.dataset.input 
+    const topic = question.dataset.topic;
     if (inputType === "radio") {
       // Extract your radio value
-      const questionValue = question.vala
-      // Mark here
-
-
+      const selectedOption = question.querySelector('input:checked').value;
+       console.log(`question aswer = ${selectedOption}`);
+       console.log(`db answer: ${answers[index][`question${index + 1}`]}`);
+       if (selectedOption == answers[index][`question${index + 1}`]) {
+        console.log(`answer matched`)
+        totalScore++;
+      }
 
     } else if(inputType === "checkbox") {
       // Extract Your Checkbox Value
+      // console.log(`The checkbox class >>> ans${index + 1}`)
+      const ansArray = []
+      const selectednputOptions = question.querySelectorAll(`.ans${index + 1}:checked`).forEach(selectednput => ansArray.push(selectednput.value))
+      console.log(ansArray)
+      const correctAnswer = answers[index][`question${index + 1}`]
+      
+      console.log(correctAnswer);
+
+      if (arraysEqual(ansArray, correctAnswer)) {
+        console.log(`answer matched`)
+        totalScore++;
+      }
+
     } else if( inputType === "select"){
       // Extract Your Select Option Value
+      const selectedOption = question.querySelector(`.ans${index + 1}`).value;
+      console.log(`question aswer = ${selectedOption}`);
+       console.log(`db answer: ${answers[index][`question${index + 1}`]}`);
+
+      if (selectedOption == answers[index][`question${index + 1}`]) {
+        console.log(`answer matched`)
+        totalScore++;
+      }
+
     } else{
       // Defaults lie here
       console.log("Where You see input??????????")
     }
 
-    
 
   }
 
+    alert(`you scored ${totalScore}`);
 
-  alert(
-    `You scored ${htmlScore}/6 in HTML\n` +
-    `You scored ${cssScore}/6 in CSS\n` +
-    `You scored ${jsScore}/6 in JavaScript`
-  );
+  // alert(
+  //   `You scored ${htmlScore}/6 in HTML\n` +
+  //   `You scored ${cssScore}/6 in CSS\n` +
+  //   `You scored ${jsScore}/6 in JavaScript`
+  // );
 
-  averageScore = htmlScore + cssScore + jsScore;
-  console.log(averageScore);
+  // averageScore = htmlScore + cssScore + jsScore;
+  // console.log(averageScore);
 
-  if (((htmlScore > 3) && (cssScore > 3) && (jsScore > 3)) && (averageScore > 11)) {
-    alert("Congratulations🎉, You have passed the test")
-  } else {
-    alert("Oops, better luck next time")
-  }
+  // if (((htmlScore > 3) && (cssScore > 3) && (jsScore > 3)) && (averageScore > 11)) {
+  //   alert("Congratulations🎉, You have passed the test")
+  // } else {
+  //   alert("Oops, better luck next time")
+  // }
 
-});
+}
+
+);
 updateButtonStates();

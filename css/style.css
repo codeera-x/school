@@ -151,6 +151,11 @@ header ul li a {
 .menu li a {
   color: var(--primary-color);
 }
+
+.media-nav{
+  display: flex;
+  gap: 1rem;
+}
 /* header section ends here */
 /****************************/
 /* hero-index section starts here */
@@ -920,10 +925,31 @@ footer {
 ****************************/
 
 /* login page starts here */
+.signup{
+  background-color: var(--section-color);
+}
+
+.signup-container{
+  display: flex;
+}
+
+.signup h1, #register h1{
+  font-size: var(--h2font-size);
+  font-weight: var(--h2font-weight);
+  color: var(--primary-color);
+  text-align: center;
+  padding-block-start: 3rem;
+}
+
+.signup-img{
+  flex: 1;
+}
+
 .form{
   padding: 3rem 5rem;
   display: flex;
   gap: 3rem;
+  flex: 0.6;
 }
 
 .form img {
@@ -960,6 +986,10 @@ footer {
   padding: 1.3rem;
   cursor: pointer;
   border-radius: 10px;
+}
+
+#register button:is(:hover, :focus-visible){
+  background-color: #a20dff;
 }
 
 /* login page ends here */
@@ -1042,9 +1072,13 @@ footer {
   padding-block-end: 1rem;
 }
 
-label {
+.question-p{
   font-size: 1.2rem;
   font-weight: 500;
+}
+
+label{
+  display: block;
 }
 
 input[type="radio"] {
@@ -1133,7 +1167,7 @@ button:disabled {
     grid-template-columns: repeat(1, 1fr);
   }
 
-  .philosophy, .research, .scholar-container, .contact-box{
+  .philosophy, .research, .scholar-container, .contact-box, .signup-container{
     flex-direction: column;
   }
 
@@ -1145,12 +1179,21 @@ button:disabled {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .research-img{
+  .research-img, .form img{
     width: 100%;
   }
 
-  .contact-img, .contact-us{
+  .contact-img, .contact-us, #register{
     width: 60%;
+  }
+
+  .signup-img {
+    width: 80%;
+    margin: auto;
+  }
+
+  .form{
+    flex-direction: column-reverse;
   }
 }
 @media (max-width: 768px) {
@@ -1188,7 +1231,7 @@ button:disabled {
     padding-block-start: 6rem;
   }
 
-  .contact-img, .contact-us{
+  .contact-img, .contact-us, #register{
     width: 80%;
   }
 }

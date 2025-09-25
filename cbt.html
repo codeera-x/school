@@ -12,8 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-      rel="stylesheet" />
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./css/style.css" />
     <title>Codeera-x | CBT</title>
   </head>
@@ -39,22 +38,16 @@
               <h2>Question 1 of 18</h2>
               <p>Topic: HTML</p>
             </div>
-            <label for="q1">What does HTML stand for?</label>
-            <div>
-              <input type="radio" id="q1" name="question1" value="Hyper Text
-              Markup Language" /> Hyper Text
-              Markup Language
-            </div>
-            <div>
-              <input type="radio" id="q1" name="question1" value="Hot Typing
-              Markup Language" /> Hot Typing
-              Markup Language
-            </div>
-            <div>
-              <input type="radio" id="q1" name="question1" value="Home Typing
-              Modern Language" /> Home Typing
-              Modern Language
-            </div>
+            <p id="q1" class="question-p">What does HTML stand for?</p>
+            <label>
+              <input class="ans1" type="radio" name="question1" value="Hyper Text Markup Language" /> Hyper Text Markup Language
+            </label>
+            <label>
+              <input class="ans1" type="radio" name="question1" value="Hot Typing Markup Language" /> Hot Typing Markup Language
+            </label>
+            <label>
+              <input class="ans1" type="radio" name="question1" value="Home Typing Modern Language" /> Home Typing Modern Language
+            </label>
           </div>
 
           <div id="question2" data-input="radio" data-topic="html" class="question">
@@ -63,48 +56,33 @@
               <p>Topic: HTML</p>
             </div>
 
-            <label for="q2"
-              >Which one of the following headers has the correct HTML
-              syntax?</label
-            >
-            <div>
-              <input type="radio" id="q2" name="question2" value="&lt h1> Welcome
-              &lt /h1 &gt" /> &lt h1> Welcome
-              &lt /h1 &gt
-            </div>
-            <div>
-              <input type="radio" id="q2" name="question2" value="{{h1}}Welcome{{:h1}}" />
-              {{h1}}Welcome{{:h1}}
-            </div>
-            <div>
-              <input type="radio" id="q2" name="question2" value="{h1:Welcome}" /> {h1:Welcome}
-            </div>
+            <p id="q2" class="question-p">Which one of the following headers has the correct HTML
+              syntax?</p>
+            <label>
+              <input class="ans2" type="radio" name="question2" value="&lt;h1> Welcome &lt;/h1&gt;" /> &lt;h1> Welcome &lt;/h1&gt;
+            </label>
+            <label>
+              <input class="ans2" type="radio" name="question2" value="{{h1}}Welcome{{:h1}}" /> {{h1}}Welcome{{:h1}}
+            </label>
+            <label>
+              <input class="ans2" type="radio" name="question2" value="{h1:Welcome}" /> {h1:Welcome}
+            </label>
           </div>
 
-          <div id="question3" data-input="select" data-input="select" data-topic="html" class="question">
+          <div id="question3" data-input="select" data-topic="html" class="question">
             <div class="questionHead">
               <h2>Question 3 of 18</h2>
               <p>Topic: HTML</p>
             </div>
 
-            <label for="q3">Who invented HTML?</label>
-            <div>
-              <select name="question3" id="q3">
+            <p id="q3" class="question-p"> Who invented HTML?</p>
+            <select class="ans3" name="question3" id="q3">
               <option value="">Select the correct Answer</option>
               <option value="Brendan Eich">Brendan Eich</option>
               <option value="Tim Berners-Lee">Tim Berners-Lee</option>
               <option value="Guido van Rossum">Guido van Rossum</option>
             </select>
-            </div>
-            <!-- <div>
-              <input type="radio" name="question3" value="W" /> Brendan Eich
-            </div>
-            <div>
-              <input type="radio" name="question3" value="C" /> Tim Berners-Lee
-            </div>
-            <div>
-              <input type="radio" name="question3" value="W" /> Guido van Rossum
-            </div> -->
+
           </div>
 
           <div id="question4" data-input="radio" data-topic="html" class="question">
@@ -112,21 +90,17 @@
               <h2>Question 4 of 18</h2>
               <p>Topic: HTML</p>
             </div>
-            <label for="q4"
-              >What is a correct HTML markup for the document type
-              declaration?</label
-            >
-            <div>
-              <input type="radio" id="q4" name="question4a" value="&lt !DOCTYPE
-              html >" /> &lt !DOCTYPE
-              html >
-            </div>
-            <div>
-              <input type="radio" id="q4" name="question4b" value="DOCTYPE html;" /> DOCTYPE html;
-            </div>
-            <div>
-              <input type="radio" id="q4" name="question4c" value="--DOCTYPE html;" /> --DOCTYPE html;
-            </div>
+            <p id="q4" class="question-p">What is a correct HTML markup for the document type
+              declaration?</p>
+            <label >
+              <input class="ans4" type="radio" name="question4" value="&lt;!DOCTYPE html&gt;" /> &lt;!DOCTYPE html&gt;
+            </label>
+            <label >
+              <input class="ans4" type="radio" name="question4" value="DOCTYPE html;" /> DOCTYPE html;
+            </label>
+            <label >
+              <input class="ans4" type="radio" name="question4" value="--DOCTYPE html;" /> --DOCTYPE html;
+            </label>
           </div>
 
           <div id="question5" data-input="radio" data-topic="html" class="question">
@@ -135,14 +109,12 @@
               <p>Topic: HTML</p>
             </div>
 
-            <label for="q5"
-              >Choose the correct HTML element for the largest heading:</label
-            >
-            <div><input type="radio" id="q5" name="question5" value=" &lt h1>" /> &lt h1></div>
-            <div>
-              <input type="radio" id="q5" name="question5" value="&lt header>" /> &lt header>
-            </div>
-            <div><input type="radio" id="q5" name="question5" value="&lt h3>" /> &lt h3></div>
+            <p id="q5" class="question-p">Choose the correct HTML element for the largest heading:</p>
+            <label><input class="ans5" type="radio" name="question5" value="&lt;h1>" /> &lt;h1></label>
+            <label>
+              <input class="ans5" type="radio" name="question5" value="&lt;header>" /> &lt;header>
+            </label>
+            <label><input class="ans5" type="radio" name="question5" value="&lt;h3>" /> &lt;h3></label>
           </div>
 
           <div id="question6" data-input="checkbox" data-topic="html" class="question">
@@ -151,14 +123,14 @@
               <p>Topic: HTML</p>
             </div>
 
-            <label for="q6">Which of these elements are block elements</label>
-            <div>
-              <input type="checkbox" id="q6" name="question6" value="The world wide web consortium" /> The world wide web consortium
-            </div>
-            <div><input type="checkbox" id="q6" name="question6" value="Google" /> Google</div>
-            <div>
-              <input type="checkbox" id="q6" name="question6" value="Microsoft" /> Microsoft
-            </div>
+            <p id="q6" class="question-p"> Which of these elements are block elements</p>
+            <label>
+              <input class="ans6" type="checkbox" name="question6" value="The world wide web consortium" /> The world wide web consortium
+            </label>
+            <label><input class="ans6" type="checkbox" name="question6" value="Google" /> Google</label>
+            <label>
+              <input class="ans6" type="checkbox" name="question6" value="Microsoft" /> Microsoft
+            </label>
           </div>
 
           <div id="question7" data-input="radio" data-topic="css" class="question">
@@ -167,15 +139,13 @@
               <p>Topic: CSS</p>
             </div>
 
-            <label for="q7"
-              >In the following example, which part is the selector? <br />
-              p { color: red; }</label
-            >
-            <div>
-              <input type="radio" id="q7" name="question7" value=" { color: red; }" /> { color: red; }
-            </div>
-            <div><input type="radio" id="q7" name="question7" value="p" /> p</div>
-            <div><input type="radio" id="q7" name="question7" value="red" /> red</div>
+            <p id="q7" class="question-p">In the following example, which part is the selector? <br />
+              p { color: red; }</p>
+            <label>
+              <input class="ans7" type="radio" name="question7" value=" { color: red; }" /> { color: red; }
+            </label>
+            <label><input class="ans7" type="radio" name="question7" value="p" /> p</label>
+            <label><input class="ans7" type="radio" name="question7" value="red" /> red</label>
           </div>
 
           <div id="question8" data-input="radio" data-topic="css" class="question">
@@ -183,16 +153,17 @@
               <h2>Question 8 of 18</h2>
               <p>Topic: CSS</p>
             </div>
-            <label for="q8">What does a 'CSS rule' consist of?</label>
-            <div>
-              <input type="radio" id="q8" name="question8" value="A selector and a declaration block" /> A selector and a declaration block
-            </div>
-            <div>
-              <input type="radio" id="q8" name="question8" value="A declaration block and an attribute" /> A declaration block and an attribute
-            </div>
-            <div>
-              <input type="radio" id="q8" name="question8" value=" A declaration block and a style" /> A declaration block and a style
-            </div>
+
+            <p id="q8" class="question-p"> What does a 'CSS rule' consist of?</p>
+            <label>
+              <input class="q8" type="radio" name="question8" value="A selector and a declaration block" /> A selector and a declaration block
+            </label>
+            <label>
+              <input class="q8" type="radio" name="question8" value="A declaration block and an attribute" /> A declaration block and an attribute
+            </label>
+            <label>
+              <input class="q8" type="radio" name="question8" value=" A declaration block and a style" /> A declaration block and a style
+            </label>
           </div>
 
           <div id="question9" data-input="radio" data-topic="css" class="question">
@@ -201,13 +172,10 @@
               <p>Topic: CSS</p>
             </div>
 
-            <label for="q9"
-              >Which CSS selector is used to
-              select an element with a specific id?</label
-            >
-            <div><input type="radio" id="q9" name="question9" value="&" checked /> &</div>
-            <div><input type="radio" id="q9" name="question9" value="#" /> #</div>
-            <div><input type="radio" id="q9" name="question9" value="." /> .</div>
+            <p id="q9" class="question-p">Which CSS selector is used to select an element with a specific id?</p>
+            <label><input class="ans9" type="radio" name="question9" value="&" /> &</label>
+            <label><input class="ans9" type="radio" name="question9" value="#" /> #</label>
+            <label><input class="ans9" type="radio" name="question9" value="." /> .</label>
           </div>
 
           <div id="question10" data-input="radio" data-topic="css" class="question">
@@ -216,16 +184,16 @@
               <p>Topic: CSS</p>
             </div>
 
-            <label for="q10">What does the universal selector (*) do in CSS?</label>
-            <div>
-              <input type="radio" id="q10" name="question10" value="Selects elements with a specific class" /> Selects elements with a specific class
-            </div>
-            <div>
-              <input type="radio" id="q10" name="question10" value="Selects all HTML elements on the page" /> Selects all HTML elements on the page
-            </div>
-            <div>
-              <input type="radio" id="q10" name="question10" value="Selects elements with a specific id" /> Selects elements with a specific id
-            </div>
+            <p id="q10" class="question-p">What does the universal selector (*) do in CSS?</p>
+            <label>
+              <input class="ans10" type="radio" name="question10" value="Selects elements with a specific class" /> Selects elements with a specific class
+            </label>
+            <label>
+              <input class="ans10" type="radio" name="question10" value="Selects all HTML elements on the page" /> Selects all HTML elements on the page
+            </label>
+            <label>
+              <input class="ans10" type="radio" name="question10" value="Selects elements with a specific id" /> Selects elements with a specific id
+            </label>
           </div>
 
           <div id="question11" data-input="checkbox" data-topic="css" class="question">
@@ -234,19 +202,17 @@
               <p>Topic: CSS</p>
             </div>
 
-            <label for="q11"
-              >Which of the following is the correct syntax to select all &lt p>
-              elements with the class 'highlight'?</label
-            >
-            <div>
-              <input type="checkbox" id="q11" name="question11a" value=".highlight p" /> .highlight p
-            </div>
-            <div>
-              <input type="checkbox" id="q11" name="question11b" value="p.highlight" /> p.highlight
-            </div>
-            <div>
-              <input type="checkbox" id="q11" name="question11c" value="p#highlight" /> p#highlight
-            </div>
+            <p id="q11" class="question-p">Which of the following is the correct syntax to select all &lt p>
+              elements with the class 'highlight'?</p>
+            <label>
+              <input class="ans11" type="checkbox" name="question11a" value=".highlight p" /> .highlight p
+            </label>
+            <label>
+              <input class="ans11" type="checkbox" name="question11b" value="p.highlight" /> p.highlight
+            </label>
+            <label>
+              <input class="ans11" type="checkbox" name="question11c" value="p#highlight" /> p#highlight
+            </label>
           </div>
 
           <div id="question12" data-input="radio" data-topic="css" class="question">
@@ -255,20 +221,16 @@
               <p>Topic: CSS</p>
             </div>
 
-            <label for="q12">What is the correct syntax for a CSS comment?</label>
-            <div>
-              <input type="radio" id="q12" name="question12" value="&lt !-- This is
-              a comment -- &rt" /> &lt !-- This is
-              a comment -- &rt
-            </div>
-            <div>
-              <input type="radio" id="q12" name="question12" value="/* This is a comment */" /> /* This is a comment */
-            </div>
-            <div>
-              <input type="radio" id="q12" name="question12" value=" # This is a
-              comment" /> # This is a
-              comment
-            </div>
+            <p id="q12" class="question-p">What is the correct syntax for a CSS comment?</p>
+            <label>
+              <input class="ans12" type="radio" name="question12" value="&lt;!-- This is a comment --&gt;" /> &lt;!-- This is a comment --&gt;
+            </label>
+            <label>
+              <input class="ans12" type="radio" name="question12" value="/* This is a comment */" /> /* This is a comment */
+            </label>
+            <label>
+              <input class="ans12" type="radio" name="question12" value=" # This is a comment" /> # This is a comment
+            </label>
           </div>
 
           <div id="question13" data-input="radio" data-topic="js" class="question">
@@ -277,16 +239,16 @@
               <p>Topic: JavaScript</p>
             </div>
 
-            <label for="q13">Who invented JavaScript?</label>
-            <div>
-              <input type="radio" id="q13" name="question13" value="Tim Berners-Lee" /> Tim Berners-Lee
-            </div>
-            <div>
-              <input type="radio" id="q13" name="question13" value="Brendan Eich" /> Brendan Eich
-            </div>
-            <div>
-              <input type="radio" id="q13" name="question13" value="Haakon Wium Lie" /> Haakon Wium Lie
-            </div>
+            <p id="q13" class="question-p">Who invented JavaScript?</p>
+            <label>
+              <input class="ans13" type="radio" name="question13" value="Tim Berners-Lee" /> Tim Berners-Lee
+            </label>
+            <label>
+              <input class="ans13" type="radio" name="question13" value="Brendan Eich" /> Brendan Eich
+            </label>
+            <label>
+              <input class="ans13" type="radio" name="question13" value="Haakon Wium Lie" /> Haakon Wium Lie
+            </label>
           </div>
 
           <div id="question14" data-input="checkbox" data-topic="js" class="question">
@@ -295,23 +257,16 @@
               <p>Topic: JavaScript</p>
             </div>
 
-            <label for="q14"
-              >Which of the following is the correct way to declare a variable
-              in JavaScript?</label
-            >
-            <div>
-              <input type="checkbox" id="q14" name="question14a" value=" const name =
-              &quot; John &quot;;" /> const name =
-              &quot; John &quot;;
-            </div>
-            <div>
-              <input type="checkbox" id="q14" name="question14b" value="var name = &quot; John &quot;;" /> var name = &quot; John &quot;;
-            </div>
-            <div>
-              <input type="checkbox" id="q14" name="question14c" value="variable name =
-              &quot; John &quot;;" /> variable name =
-              &quot; John &quot;;
-            </div>
+            <p id="q14" class="question-p">Which of the following is the correct way to declare a variable in JavaScript?</p>
+            <label>
+              <input class="ans14" type="checkbox" name="question14a" value="const name = &quot; John &quot;" /> const name = &quot; John &quot;;
+            </label>
+            <label>
+              <input class="ans14" type="checkbox" name="question14b" value="var name = &quot; John &quot;" /> var name = &quot; John &quot;;
+            </label>
+            <label>
+              <input class="ans14" type="checkbox" name="question14c" value="variable name = &quot; John &quot;" /> variable name = &quot; John &quot;;
+            </label>
           </div>
 
           <div id="question15" data-input="checkbox" data-topic="js" class="question">
@@ -320,15 +275,10 @@
               <p>Topic: JavaScript</p>
             </div>
 
-            <label for="q15"
-              >What is the output of the following code? <br />
-              console.log(typeof 42);</label
-            >
-            <div>
-              <input type="checkbox" id="q15" name="question15" value="integer" /> integer
-            </div>
-            <div><input type="checkbox" id="q15" name="question15" value="float" /> float</div>
-            <div><input type="checkbox" id="q15" name="question15" value="number" /> number</div>
+            <p id="q15" class="question-p">What is the output of the following code? <br /> console.log(typeof 42);</p>
+            <label><input class="ans15" type="checkbox" name="question15" value="integer" /> integer</label>
+            <label><input class="ans15" type="checkbox" name="question15" value="float" /> float</label>
+            <label><input class="ans15" type="checkbox" name="question15" value="number" /> number</label>
           </div>
 
           <div id="question16" data-input="radio" data-topic="js" class="question">
@@ -337,15 +287,10 @@
               <p>Topic: JavaScript</p>
             </div>
 
-            <label for="q16"
-              >Which method is used to add an element to the end of an
-              array?</label
-            >
-            <div>
-              <input type="radio" id="q16" name="question16" value="shift()" /> shift()
-            </div>
-            <div><input type="radio" id="q16" name="question16" value="pop()" /> pop()</div>
-            <div><input type="radio" id="q16" name="question16" value="push()" /> push()</div>
+            <p id="q16" class="question-p">Which method is used to add an element to the end of an array?</p>
+            <label><input class="ans16" type="radio" name="question16" value="shift()" /> shift()</label>
+            <label><input class="ans16" type="radio" name="question16" value="pop()" /> pop()</label>
+            <label><input class="ans16" type="radio" name="question16" value="push()" /> push()</label>
           </div>
 
           <div id="question17" data-input="radio" data-topic="js" class="question">
@@ -354,13 +299,11 @@
               <p>Topic: JavaScript</p>
             </div>
 
-            <label for="q17"
-              >What will the following code print? <br />
-              console.log("5" + 3);</label
-            >
-            <div><input type="radio" id="q17" name="question17" value="8" /> 8</div>
-            <div><input type="radio" id="q17" name="question17" value="NaN" /> NaN</div>
-            <div><input type="radio" id="q17" name="question17" value="53" /> 53</div>
+            <p id="q17" class="question-p">What will the following code print? <br />
+              console.log("5" + 3);</p>
+            <label><input class="ans17" type="radio" name="question17" value="8" /> 8</label>
+            <label><input class="ans17" type="radio" name="question17" value="NaN" /> NaN</label>
+            <label><input class="ans17" type="radio" name="question17" value="53" /> 53</label>
           </div>
 
           <div id="question18" data-input="checkbox" data-topic="js" class="question">
@@ -369,18 +312,10 @@
               <p>Topic: JavaScript</p>
             </div>
 
-            <label for="q18"
-              >Which of these is a loop used in JavaScript</label
-            >
-            <div>
-              <input type="checkbox" id="q18" name="question18" value="for loop" /> for loop
-            </div>
-            <div>
-              <input type="checkbox" id="q18" name="question18" value="while loop" /> while loop
-            </div>
-            <div>
-              <input type="checkbox" id="q18" name="question18" value="do...while loop" /> do...while loop
-            </div>
+            <p id="q18" class="question-p"> Which of these is a loop used in JavaScript </p>
+            <label> <input class="ans18" type="checkbox" name="question18" value="for loop" /> for loop </label>
+            <label> <input class="ans18" type="checkbox" name="question18" value="while loop" /> while loop </label>
+            <label> <input class="ans18" type="checkbox" name="question18" value="do...while loop" /> do...while loop </label>
           </div>
         </div>
 
